@@ -1,0 +1,15 @@
+{
+  "name": "reproduction",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "astro": "astro",
+    "build": "astro build",
+    "dev": "astro dev",
+    "preview": "wrangler pages dev ./dist"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^13.0.0-beta.5",
+    "astro": "^6.0.0-beta.9"
+  }
+}

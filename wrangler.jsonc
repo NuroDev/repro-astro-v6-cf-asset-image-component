@@ -1,0 +1,12 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "repro-astro-v6-cf-asset-image-component",
+	"main": "@astrojs/cloudflare/entrypoints/server",
+	"compatibility_date": "2026-01-31",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true
+	}
+}

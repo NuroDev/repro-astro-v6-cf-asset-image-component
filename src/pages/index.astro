@@ -1,0 +1,19 @@
+---
+import { Image } from "astro:assets";
+import myImage from "../assets/shuttle.jpg";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro</title>
+  </head>
+  <body>
+    <h1>Hello World</h1>
+    <Image alt="Avatar" src={myImage} width={400} height={300} />
+  </body>
+</html>
